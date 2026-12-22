@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.KulfSMS" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">#0f1e36</item>
+        <item name="android:navigationBarColor">#0f1e36</item>
+        <item name="android:windowBackground">#0a1428</item>
+    </style>
+</resources>
